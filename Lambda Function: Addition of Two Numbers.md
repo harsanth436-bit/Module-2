@@ -28,4 +28,4 @@ Sum = 30
 
 ## Result
 
-hus, the Python program to define a lambda function that takes two arguments a and b and returns their sum was executed successfully.
+Thus, the Python program to define a lambda function that takes two arguments a and b and returns their sum was executed successfully.
